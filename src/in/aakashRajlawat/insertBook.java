@@ -2,6 +2,7 @@ package in.aakashRajlawat;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
+import java.sql.ResultSet;
 import java.sql.Statement;
 
 public class insertBook {
@@ -10,8 +11,9 @@ public class insertBook {
     private static final String dbUrl = "jdbc:mysql://localhost:3306/clz";
     private static final String dbUser = "root";
     private static final String dbPassword = "D@ttebayo619";
-    private static final String Sql_Query = "INSERT INTO students VALUES(6,'Arjun',21)";
-
+    private static final String insertSql_Query = "INSERT INTO students VALUES(6,'Arjun',21)";
+    private static final String deleteSqlQuery = "DELETE FROM students WHERE id=6";
+    private static final String selectSqlQuery = "SELECT * FROM students";
     static void main(String[] args) throws Exception {
 
         //Step-1 : Load the driver
@@ -24,7 +26,7 @@ public class insertBook {
         Statement stmt = con.createStatement();
 
         //Step-4 : Execute Query using statement
-        int rowsAffected = stmt.executeUpdate(Sql_Query);
+        int rowsAffected = stmt.executeUpdate(deleteSqlQuery);
 
         //Step-5: Process Result
 
