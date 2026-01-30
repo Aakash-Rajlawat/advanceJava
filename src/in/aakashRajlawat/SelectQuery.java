@@ -29,7 +29,7 @@ public class SelectQuery {
 
         //Step-5: Process Result
 
-        if (rs.next()){
+        while (rs.next()) {
             int studentsId = rs.getInt("id");
             String studentName = rs.getString("name");
             int studentAge = rs.getInt("age");
@@ -37,10 +37,11 @@ public class SelectQuery {
             System.out.println(studentsId);
             System.out.println(studentName);
             System.out.println(studentAge);
+            System.out.println("=============================");
 
-        }else {
-            System.out.println("No more Data to retrieve");
         }
+
+
 
         //step-6 : Close connection
         con.close();
