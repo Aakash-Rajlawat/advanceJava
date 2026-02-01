@@ -46,7 +46,7 @@ public class mobile {
         ResultSet rs = pstmt.executeQuery();
 
         while(rs.next()){
-            System.out.println(rs.getInt(1) + rs.getString(2) + rs.getDouble(3));
+            System.out.println(rs.getInt(1) +"--"+ rs.getString(2) +"--"+ rs.getDouble(3));
         }
 
         con.close();
