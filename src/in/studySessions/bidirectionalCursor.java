@@ -1,4 +1,4 @@
-package in.aakashRajlawat;
+package in.studySessions;
 
 import java.sql.*;
 
