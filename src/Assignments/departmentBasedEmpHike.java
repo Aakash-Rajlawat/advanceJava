@@ -21,7 +21,7 @@ public class departmentBasedEmpHike {
     static long start = System.nanoTime();
 
     static void main(String[] args) throws SQLException {
-
+ 
 
         Scanner s = new Scanner(System.in);
 
