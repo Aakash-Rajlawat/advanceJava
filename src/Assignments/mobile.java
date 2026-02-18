@@ -27,7 +27,7 @@ public class mobile {
         Double usersBudget = s.nextDouble();
 
 
-
+        
         StringBuilder sql = new StringBuilder(query);
 
 
